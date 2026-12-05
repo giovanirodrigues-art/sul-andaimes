@@ -65,7 +65,7 @@ RODAPE = """<footer class="rodape">
     </select></label>
     <label>Detalhes (opcional)<textarea name="detalhe" rows="2" maxlength="300" placeholder="Altura, prazo, tipo de serviço..."></textarea></label>
     <label class="isca" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
-    <label class="aceite"><input type="checkbox" name="aceite" required> Autorizo a Sul Andaimes a usar estes dados para responder ao meu pedido (<a href="politica-de-privacidade.html" target="_blank">Política de Privacidade</a>).</label>
+    <label class="aceite"><input type="checkbox" name="aceite" required><span>Autorizo a Sul Andaimes a usar estes dados para responder ao meu pedido (<a href="politica-de-privacidade.html" target="_blank">Política de Privacidade</a>).</span></label>
     <p class="erro" role="alert"></p>
     <button class="btn" type="submit">Enviar pedido</button>
   </form>
@@ -76,8 +76,8 @@ RODAPE = """<footer class="rodape">
     <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a>
   </div>
 </dialog>
-<script src="assets/site.js?v=4" defer></script>
-<script src="assets/lead.js?v=4" defer></script>"""
+<script src="assets/site.js?v=5" defer></script>
+<script src="assets/lead.js?v=5" defer></script>"""
 
 
 def monta(nome):
