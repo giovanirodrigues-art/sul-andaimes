@@ -209,6 +209,22 @@ dialog.zoom form button { background:var(--laranja); border:0; border-radius:50%
 .js .revela { opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; }
 .js .revela.visivel { opacity:1; transform:none; }
 
+/* pop-up de orçamento */
+dialog.lead { border:0; border-radius:14px; padding:0; width:min(520px, calc(100vw - 24px)); max-height:calc(100dvh - 24px); overflow:auto; border-top:6px solid var(--laranja); }
+dialog.lead::backdrop { background:rgba(15,17,19,.8); }
+dialog.lead form, dialog.lead .ok { padding:28px clamp(18px, 5vw, 32px) 26px; position:relative; }
+dialog.lead h2 { font-size:clamp(1.8rem, 6vw, 2.4rem); margin:0 0 4px; }
+.lead-sub { margin:0 0 18px; color:var(--cinza); }
+dialog.lead label { display:block; font-weight:600; font-size:.92rem; margin-bottom:12px; color:var(--grafite); }
+dialog.lead input:not([type=checkbox]), dialog.lead select, dialog.lead textarea { display:block; width:100%; margin-top:5px; padding:12px 14px; font:inherit; font-weight:400; border:1.5px solid #C9C5BD; border-radius:8px; background:#fff; }
+dialog.lead input:focus, dialog.lead select:focus, dialog.lead textarea:focus { border-color:var(--verde); outline:2px solid var(--verde); outline-offset:0; }
+dialog.lead .aceite { font-weight:400; font-size:.85rem; display:flex; gap:10px; align-items:flex-start; color:var(--cinza); }
+dialog.lead .aceite input { margin-top:3px; width:18px; height:18px; flex:none; accent-color:var(--verde); }
+dialog.lead .isca { position:absolute; left:-9999px; }
+dialog.lead .erro { color:#B3261E; font-weight:600; min-height:1.2em; margin:4px 0 10px; font-size:.92rem; }
+dialog.lead button[type=submit] { width:100%; justify-content:center; }
+dialog.lead .fecha { position:absolute; top:10px; right:10px; width:40px; height:40px; border:0; background:var(--concreto); border-radius:50%; font-size:1.4rem; cursor:pointer; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior:auto; }
   *, *::before, *::after { animation:none !important; transition:none !important; }

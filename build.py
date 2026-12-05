@@ -51,7 +51,33 @@ RODAPE = """<footer class="rodape">
   </div>
 </footer>
 <a class="zap" href="{zap}" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
-<script src="assets/site.js?v=3" defer></script>"""
+<dialog id="lead" class="lead" aria-labelledby="lead-t">
+  <form novalidate>
+    <button type="button" class="fecha" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <p class="eyebrow">Orçamento sem compromisso</p>
+    <h2 id="lead-t" class="display">Conte sobre a sua obra</h2>
+    <p class="lead-sub">Respondemos em horário comercial pelo WhatsApp.</p>
+    <label>Seu nome<input name="nome" autocomplete="name" maxlength="80" required></label>
+    <label>WhatsApp com DDD<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(51) 99999-9999" required></label>
+    <label>Cidade da obra<input name="cidade" autocomplete="address-level2" maxlength="60"></label>
+    <label>O que você precisa?<select name="servico">
+      <option>Balancim (fachada)</option><option>Mini grua</option><option>Grua de grande porte</option><option>Desenho técnico / montagem</option><option>Compra de equipamento</option><option>Outro</option>
+    </select></label>
+    <label>Detalhes (opcional)<textarea name="detalhe" rows="2" maxlength="300" placeholder="Altura, prazo, tipo de serviço..."></textarea></label>
+    <label class="isca" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+    <label class="aceite"><input type="checkbox" name="aceite" required> Autorizo a Sul Andaimes a usar estes dados para responder ao meu pedido (<a href="politica-de-privacidade.html" target="_blank">Política de Privacidade</a>).</label>
+    <p class="erro" role="alert"></p>
+    <button class="btn" type="submit">Enviar pedido</button>
+  </form>
+  <div class="ok" hidden>
+    <p class="eyebrow">Pedido recebido</p>
+    <h2 class="display">Obrigado! Já estamos com o seu pedido.</h2>
+    <p>Nossa equipe chama você no WhatsApp em horário comercial. Se preferir adiantar, fale agora:</p>
+    <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a>
+  </div>
+</dialog>
+<script src="assets/site.js?v=4" defer></script>
+<script src="assets/lead.js?v=4" defer></script>"""
 
 
 def monta(nome):
