@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sul Andaimes | Balancins, andaimes e gruas em Cachoeirinha/RS</title>
+<meta name="description" content="Locação, venda e fabricação de balancins elétricos e manuais, andaimes, mini gruas e gruas desde 2001. Cachoeirinha e Grande Porto Alegre. Peça seu orçamento pelo WhatsApp.">
+<meta property="og:title" content="Sul Andaimes: locação, venda e fabricação desde 2001">
+<meta property="og:description" content="Balancins, andaimes e gruas para a sua obra. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="img/og.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Saira+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+<style>
+  :root { --laranja:#F49717; --verde:#12602D; --verde-esc:#0C4220; --grafite:#22262A; --concreto:#E9E7E3; --texto:#2B3035; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  body { margin:0; font:17px/1.6 Inter, "Segoe UI", system-ui, sans-serif; color:var(--texto); background:#fff; }
+  img { max-width:100%; display:block; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--laranja); outline-offset:3px; }
+  .display { font-family:"Saira Condensed", "Arial Narrow", sans-serif; font-style:italic; font-weight:800; text-transform:uppercase; letter-spacing:.01em; line-height:.95; }
+  .wrap { max-width:1140px; margin:0 auto; padding:0 22px; }
+
+  /* topo */
+  .topo { position:sticky; top:0; z-index:10; background:var(--grafite); color:#fff; }
+  .topo .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .marca { display:flex; align-items:center; gap:10px; text-decoration:none; }
+  .marca img { height:36px; width:auto; }
+  .marca span { font-size:1.55rem; }
+  .topo nav { display:flex; gap:22px; font-size:.95rem; }
+  .topo nav a { text-decoration:none; color:#C9CDD2; }
+  .topo nav a:hover { color:#fff; }
+  @media (max-width:760px) { .topo nav { display:none; } }
+
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--laranja); color:var(--grafite); font-weight:600; text-decoration:none; padding:14px 22px; border-radius:6px; }
+  .btn:hover { background:#FFAA33; }
+  .btn.sec { background:transparent; color:#fff; box-shadow:inset 0 0 0 2px rgba(255,255,255,.5); }
+  .btn.sec:hover { box-shadow:inset 0 0 0 2px #fff; }
+  .btn svg { width:20px; height:20px; }
+
+  /* abertura: foto real dos balancins + fita diagonal com as cores do S */
+  .hero { position:relative; color:#fff; background:var(--grafite) url(img/balancins-fachada.jpg) center/cover; min-height:min(88vh, 760px); display:flex; align-items:flex-end; overflow:hidden; }
+  .hero::before { content:""; position:absolute; inset:0; background:linear-gradient(100deg, rgba(34,38,42,.94) 0%, rgba(34,38,42,.82) 46%, rgba(34,38,42,.15) 100%); }
+  .fita { position:absolute; right:-6%; top:0; bottom:0; width:34%; display:flex; gap:18px; transform:skewX(-24deg); opacity:.9; pointer-events:none; }
+  .fita i { flex:1; }
+  .fita i:first-child { background:linear-gradient(180deg, var(--laranja), #F7B65A); }
+  .fita i:last-child { background:linear-gradient(180deg, var(--verde), var(--verde-esc)); }
+  @media (max-width:760px) { .fita { width:30%; right:-18%; opacity:.55; } }
+  .hero .wrap { position:relative; padding-top:90px; padding-bottom:70px; width:100%; }
+  .hero h1 { font-size:clamp(2.8rem, 7.5vw, 5.6rem); margin:0 0 18px; max-width:12ch; }
+  .hero h1 em { color:var(--laranja); font-style:inherit; }
+  .hero p { max-width:44ch; font-size:1.12rem; color:#DDE1E5; margin:0 0 28px; }
+  .acoes { display:flex; flex-wrap:wrap; gap:14px; }
+  .selo { margin-top:40px; display:flex; flex-wrap:wrap; gap:10px 28px; font-size:.92rem; color:#C9CDD2; }
+  .selo b { color:#fff; }
+
+  section { padding:84px 0; }
+  .eyebrow { color:var(--verde); font-weight:600; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; margin:0 0 8px; }
+  h2 { font-size:clamp(2.1rem, 4.6vw, 3.2rem); margin:0 0 14px; color:var(--grafite); }
+  .lead { max-width:60ch; margin:0 0 40px; }
+
+  /* equipamentos */
+  .grade { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px; }
+  .card { background:var(--concreto); border-radius:10px; padding:26px 24px 24px; border-top:5px solid var(--laranja); }
+  .card:nth-child(even) { border-top-color:var(--verde); }
+  .card h3 { font-size:1.75rem; margin:0 0 8px; color:var(--grafite); }
+  .card p { margin:0 0 14px; font-size:.97rem; }
+  .card a { font-weight:600; color:var(--verde); text-decoration:none; }
+  .card a:hover { text-decoration:underline; }
+
+  /* faixa locação · venda · fabricação */
+  .faixa { background:var(--grafite); color:#fff; padding:0; overflow:hidden; }
+  .faixa .wrap { display:grid; grid-template-columns:1fr 1fr; align-items:stretch; }
+  .faixa .txt { padding:72px 40px 72px 0; }
+  .faixa h2 { color:#fff; }
+  .faixa ol { list-style:none; padding:0; margin:28px 0 0; display:grid; gap:18px; }
+  .faixa li { display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:baseline; }
+  .faixa li .display { color:var(--laranja); font-size:1.7rem; }
+  .faixa .foto { background:url(img/grua.jpg) center/cover; min-height:340px; margin-right:-22px; }
+  @media (max-width:820px) { .faixa .wrap { grid-template-columns:1fr; } .faixa .txt { padding:64px 0 32px; } .faixa .foto { margin:0 -22px; } }
+
+  /* sobre */
+  .sobre .wrap { display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:center; }
+  .sobre img { width:min(100%, 340px); margin:0 auto; }
+  .fatos { display:grid; grid-template-columns:repeat(3, auto); gap:8px 34px; justify-content:start; margin-top:26px; }
+  .fatos .display { font-size:2.6rem; color:var(--verde); }
+  .fatos small { display:block; font-size:.85rem; color:#5A6168; }
+  @media (max-width:820px) { .sobre .wrap { grid-template-columns:1fr; } .sobre img { order:-1; width:200px; } }
+
+  /* contato */
+  .contato { background:var(--concreto); }
+  .contato .wrap { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  .canais { list-style:none; padding:0; margin:0; display:grid; gap:14px; }
+  .canais li { background:#fff; border-radius:10px; padding:18px 20px; }
+  .canais small { display:block; color:#5A6168; font-size:.82rem; text-transform:uppercase; letter-spacing:.08em; }
+  .canais a { font-weight:600; font-size:1.12rem; text-decoration:none; color:var(--grafite); }
+  .canais a:hover { color:var(--verde); }
+  @media (max-width:820px) { .contato .wrap { grid-template-columns:1fr; } }
+
+  footer { background:var(--grafite); color:#A9AFB5; font-size:.88rem; padding:28px 0; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between; }
+  footer a { color:#fff; }
+
+  .zap { position:fixed; right:18px; bottom:18px; z-index:20; width:58px; height:58px; border-radius:50%; background:#25D366; display:grid; place-items:center; box-shadow:0 6px 18px rgba(0,0,0,.25); }
+  .zap svg { width:30px; height:30px; fill:#fff; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Sul Andaimes, início"><img src="img/favicon.png" alt="" width="36" height="36"><span class="display">Sul Andaimes</span></a>
+    <nav aria-label="Seções"><a href="#equipamentos">Equipamentos</a><a href="#empresa">A empresa</a><a href="#contato">Contato</a></nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" aria-labelledby="titulo">
+    <div class="fita" aria-hidden="true"><i></i><i></i></div>
+    <div class="wrap">
+      <h1 id="titulo" class="display">Sua obra no <em>alto</em>, com segurança.</h1>
+      <p>Locação, venda e fabricação de balancins, andaimes e gruas para construtoras e empreiteiras do Rio Grande do Sul.</p>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+        <a class="btn sec" href="#equipamentos">Ver equipamentos</a>
+      </div>
+      <div class="selo"><span><b>Desde 2001</b> no mercado</span><span>Sede em <b>Cachoeirinha/RS</b></span><span><b>Fabricação própria</b></span></div>
+    </div>
+  </section>
+
+  <section id="equipamentos" aria-labelledby="t-equip">
+    <div class="wrap">
+      <p class="eyebrow">Equipamentos</p>
+      <h2 id="t-equip" class="display">O que a sua obra precisa</h2>
+      <p class="lead">Para fachada, reboco, pintura, vidro e movimentação de carga. Diga a altura e o tipo de serviço que indicamos o equipamento.</p>
+      <div class="grade">
+        <article class="card"><h3 class="display">Balancim elétrico</h3><p>Plataforma suspensa com motor para trabalho em fachada, com subida e descida no comando.</p><a href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20balancim%20el%C3%A9trico." target="_blank" rel="noopener">Orçar balancim elétrico →</a></article>
+        <article class="card"><h3 class="display">Balancim manual</h3><p>Plataforma suspensa de acionamento manual, para serviços de fachada de menor porte.</p><a href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20balancim%20manual." target="_blank" rel="noopener">Orçar balancim manual →</a></article>
+        <article class="card"><h3 class="display">Mini grua</h3><p>Içamento de material entre pavimentos, sem precisar de grua de grande porte.</p><a href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20mini%20grua." target="_blank" rel="noopener">Orçar mini grua →</a></article>
+        <article class="card"><h3 class="display">Grua de grande porte</h3><p>Movimentação de carga pesada em obras verticais.</p><a href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20grua." target="_blank" rel="noopener">Orçar grua →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="txt">
+        <p class="eyebrow" style="color:var(--laranja)">Como trabalhamos</p>
+        <h2 id="t-como" class="display">Locação, venda e fabricação</h2>
+        <ol>
+          <li><span class="display">Locação</span><span>Equipamento pelo tempo da obra, sem comprar.</span></li>
+          <li><span class="display">Venda</span><span>Para quem usa sempre e quer ter o próprio.</span></li>
+          <li><span class="display">Fabricação</span><span>Fabricamos os equipamentos, o que agiliza peças e manutenção.</span></li>
+        </ol>
+      </div>
+      <div class="foto" role="img" aria-label="Grua laranja contra o céu"></div>
+    </div>
+  </section>
+
+  <section id="empresa" class="sobre" aria-labelledby="t-empresa">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">A empresa</p>
+        <h2 id="t-empresa" class="display">25 anos de obra no Sul</h2>
+        <p>A Sul Andaimes e Locações começou em agosto de 2001 em Cachoeirinha, na Grande Porto Alegre, alugando andaimes. Hoje loca, vende e fabrica balancins, mini gruas e gruas para construtoras, empreiteiras e prestadores de serviço de fachada.</p>
+        <div class="fatos">
+          <div><span class="display">2001</span><small>início das atividades</small></div>
+          <div><span class="display">4</span><small>linhas de equipamento</small></div>
+          <div><span class="display">RS</span><small>sede em Cachoeirinha</small></div>
+        </div>
+      </div>
+      <img src="img/s-3d.png" alt="Símbolo da Sul Andaimes em 3D" width="340" height="490" loading="lazy">
+    </div>
+  </section>
+
+  <section id="contato" class="contato" aria-labelledby="t-contato">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 id="t-contato" class="display">Peça seu orçamento</h2>
+        <p>Mande pelo WhatsApp a cidade da obra, a altura e o tipo de serviço. Respondemos em horário comercial.</p>
+        <p><a class="btn" href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a></p>
+      </div>
+      <ul class="canais">
+        <li><small>WhatsApp</small><a href="https://wa.me/5551981467518" target="_blank" rel="noopener">(51) 98146-7518</a></li>
+        <li><small>Telefone</small><a href="tel:+555133561123">(51) 3356-1123</a></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/sul.andaimes/" target="_blank" rel="noopener">@sul.andaimes</a></li>
+        <li><small>Endereço</small><a href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Zingano+586+Cachoeirinha+RS" target="_blank" rel="noopener">Rua José Zingano, 586, Pav. 01<br>Distrito Industrial, Cachoeirinha/RS</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sul Andaimes e Locações Ltda. · CNPJ 04.589.078/0001-44</span>
+    <a href="politica-de-privacidade.html">Política de Privacidade</a>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+</body>
+</html>
