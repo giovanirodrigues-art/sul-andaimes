@@ -6,7 +6,7 @@ img { max-width:100%; display:block; }
 a { color:inherit; }
 :focus-visible { outline:3px solid var(--laranja); outline-offset:3px; }
 .display { font-family:"Saira Condensed", "Arial Narrow", sans-serif; font-style:italic; font-weight:800; text-transform:uppercase; letter-spacing:.01em; line-height:.95; }
-.wrap { max-width:1180px; margin:0 auto; padding:0 22px; }
+.wrap { max-width:min(1320px, 92vw); margin:0 auto; padding:0 22px; }
 .pular { position:absolute; left:-999px; top:8px; background:var(--laranja); color:var(--grafite); padding:8px 14px; z-index:50; }
 .pular:focus { left:8px; }
 
@@ -169,7 +169,7 @@ dialog.zoom form button { background:var(--laranja); border:0; border-radius:50%
 .ficha dl { display:grid; grid-template-columns:auto 1fr; gap:8px 20px; margin:22px 0 26px; }
 .ficha dt { font-weight:600; color:var(--grafite); }
 .ficha dd { margin:0; }
-@media (max-width:860px) { .ficha { grid-template-columns:1fr; gap:24px; } }
+@media (max-width:860px) { .ficha { grid-template-columns:1fr; gap:24px; } .ficha .foto, .lado .foto { aspect-ratio:16/10; } }
 
 /* contato */
 .canais { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
