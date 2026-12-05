@@ -51,7 +51,7 @@ RODAPE = """<footer class="rodape">
   </div>
 </footer>
 <a class="zap" href="{zap}" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
-<script src="assets/site.js" defer></script>"""
+<script src="assets/site.js?v=3" defer></script>"""
 
 
 def monta(nome):
