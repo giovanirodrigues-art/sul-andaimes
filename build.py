@@ -41,12 +41,12 @@ RODAPE = """<footer class="rodape">
     </div>
     <div>
       <h3>Onde estamos</h3>
-      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=Estrada+Jos%C3%A9+Zingano+586+Cachoeirinha+RS" target="_blank" rel="noopener">Estrada José Zingano, 586, Pav. 01<br>Distrito Industrial<br>Cachoeirinha/RS · CEP 94930-280</a></address>
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=Estrada+Jos%C3%A9+Zingano+586+Cachoeirinha+RS" target="_blank" rel="noopener">Estrada José Zingano, 586, Pav. 01<br>Distrito Industrial<br>Cachoeirinha/RS<br>CEP 94930-280</a></address>
       <p style="margin-top:14px">Locação em todo o Rio Grande do Sul.<br>Registro no CREA-RS.</p>
     </div>
   </div>
   <div class="wrap base">
-    <span>© 2001-2026 Sul Andaimes e Locações Ltda. · CNPJ 04.589.078/0001-44</span>
+    <span>© 2001-2026 Sul Andaimes e Locações Ltda., CNPJ 04.589.078/0001-44</span>
     <span>Andaimes suspensos conforme NR 18 e ABNT 6494</span>
   </div>
 </footer>
@@ -54,8 +54,7 @@ RODAPE = """<footer class="rodape">
 <dialog id="lead" class="lead" aria-labelledby="lead-t">
   <form novalidate>
     <button type="button" class="fecha" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
-    <p class="eyebrow">Orçamento sem compromisso</p>
-    <h2 id="lead-t" class="display">Conte sobre a sua obra</h2>
+    <h2 id="lead-t" class="display">Pedir orçamento</h2>
     <p class="lead-sub">Respondemos em horário comercial pelo WhatsApp.</p>
     <label>Seu nome<input name="nome" autocomplete="name" maxlength="80" required></label>
     <label>WhatsApp com DDD<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(51) 99999-9999" required></label>
@@ -70,13 +69,12 @@ RODAPE = """<footer class="rodape">
     <button class="btn" type="submit">Enviar pedido</button>
   </form>
   <div class="ok" hidden>
-    <p class="eyebrow">Pedido recebido</p>
-    <h2 class="display">Obrigado! Já estamos com o seu pedido.</h2>
-    <p>Nossa equipe chama você no WhatsApp em horário comercial. Se preferir adiantar, fale agora:</p>
-    <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a>
+    <h2 class="display">Pedido enviado</h2>
+    <p>Obrigado. Vamos responder pelo WhatsApp em horário comercial.</p>
+    <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Abrir o WhatsApp</a>
   </div>
 </dialog>
-<script src="assets/site.js?v=5" defer></script>
+<script src="assets/site.js?v=6" defer></script>
 <script src="assets/lead.js?v=5" defer></script>"""
 
 

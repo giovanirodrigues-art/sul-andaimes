@@ -11,7 +11,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=9">
+<link rel="stylesheet" href="assets/site.css?v=10">
 </head>
 <body>
 <!--topo-->
@@ -32,17 +32,15 @@
   <section class="cab" style="background-image:url(img/obras/grua-ceu.jpg)">
     <div class="wrap">
       <p class="migalha"><a href="index.html">Início</a> / Equipamentos</p>
-      <p class="eyebrow">Locação, venda e fabricação</p>
-      <h1 class="display">O equipamento certo para cada altura</h1>
+      <h1 class="display">Equipamentos</h1>
       <p>Todos com montagem e acompanhamento da nossa equipe técnica. Locação em todo o Rio Grande do Sul; venda sob consulta.</p>
     </div>
   </section>
 
   <div class="wrap">
     <article id="balancins" class="ficha">
-      <div class="foto revela"><img src="img/balancins-fachada.jpg" alt="Balancins suspensos em fachada de prédio" loading="lazy"></div>
-      <div class="revela">
-        <p class="eyebrow">Andaimes suspensos</p>
+      <div class="foto"><img src="img/balancins-fachada.jpg" alt="Balancins suspensos em fachada de prédio" loading="lazy"></div>
+      <div>
         <h2 class="display">Balancins manual e elétrico</h2>
         <p>Plataforma suspensa para trabalhar na fachada: pintura, reboco, textura, vidro, ACM e revestimento. O manual atende serviço de menor porte; o elétrico sobe e desce no comando e poupa tempo em prédio alto.</p>
         <dl>
@@ -56,9 +54,8 @@
     </article>
 
     <article id="mini-grua" class="ficha">
-      <div class="foto revela"><img src="img/obras/mini-grua-fachada.jpg" alt="Mini grua içando material junto à fachada de um prédio" loading="lazy"></div>
-      <div class="revela">
-        <p class="eyebrow">Fabricação própria</p>
+      <div class="foto"><img src="img/obras/mini-grua-fachada.jpg" alt="Mini grua içando material junto à fachada de um prédio" loading="lazy"></div>
+      <div>
         <h2 class="display">Mini grua GSA 500</h2>
         <p>Projetada e fabricada pela Sul Andaimes para subir material entre os andares sem precisar de uma grua de grande porte. Quem fabrica tem a peça à mão, o que deixa a manutenção rápida.</p>
         <dl>
@@ -72,9 +69,8 @@
     </article>
 
     <article id="gruas" class="ficha">
-      <div class="foto revela"><img src="img/obras/grua-laje.jpg" alt="Grua de torre sobre laje armada em obra" loading="lazy"></div>
-      <div class="revela">
-        <p class="eyebrow">Carga pesada</p>
+      <div class="foto"><img src="img/obras/grua-laje.jpg" alt="Grua de torre sobre laje armada em obra" loading="lazy"></div>
+      <div>
         <h2 class="display">Gruas de grande porte</h2>
         <p>Para obra vertical com carga pesada. Montamos, desmontamos, fazemos a telescopagem e a manutenção de gruas fixas, móveis e ascensionais, pequenas e grandes.</p>
         <dl>
@@ -89,7 +85,7 @@
 
   <section class="chamada">
     <div class="wrap">
-      <h2 class="display">Não sabe qual escolher? Fale com a equipe técnica.</h2>
+      <h2 class="display">Peça um orçamento</h2>
       <a class="btn" href="https://wa.me/5551981467518?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
     </div>
   </section>
@@ -119,12 +115,12 @@
     </div>
     <div>
       <h3>Onde estamos</h3>
-      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=Estrada+Jos%C3%A9+Zingano+586+Cachoeirinha+RS" target="_blank" rel="noopener">Estrada José Zingano, 586, Pav. 01<br>Distrito Industrial<br>Cachoeirinha/RS · CEP 94930-280</a></address>
+      <address><a href="https://www.google.com/maps/search/?api=1&amp;query=Estrada+Jos%C3%A9+Zingano+586+Cachoeirinha+RS" target="_blank" rel="noopener">Estrada José Zingano, 586, Pav. 01<br>Distrito Industrial<br>Cachoeirinha/RS<br>CEP 94930-280</a></address>
       <p style="margin-top:14px">Locação em todo o Rio Grande do Sul.<br>Registro no CREA-RS.</p>
     </div>
   </div>
   <div class="wrap base">
-    <span>© 2001-2026 Sul Andaimes e Locações Ltda. · CNPJ 04.589.078/0001-44</span>
+    <span>© 2001-2026 Sul Andaimes e Locações Ltda., CNPJ 04.589.078/0001-44</span>
     <span>Andaimes suspensos conforme NR 18 e ABNT 6494</span>
   </div>
 </footer>
@@ -132,8 +128,7 @@
 <dialog id="lead" class="lead" aria-labelledby="lead-t">
   <form novalidate>
     <button type="button" class="fecha" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
-    <p class="eyebrow">Orçamento sem compromisso</p>
-    <h2 id="lead-t" class="display">Conte sobre a sua obra</h2>
+    <h2 id="lead-t" class="display">Pedir orçamento</h2>
     <p class="lead-sub">Respondemos em horário comercial pelo WhatsApp.</p>
     <label>Seu nome<input name="nome" autocomplete="name" maxlength="80" required></label>
     <label>WhatsApp com DDD<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(51) 99999-9999" required></label>
@@ -148,13 +143,12 @@
     <button class="btn" type="submit">Enviar pedido</button>
   </form>
   <div class="ok" hidden>
-    <p class="eyebrow">Pedido recebido</p>
-    <h2 class="display">Obrigado! Já estamos com o seu pedido.</h2>
-    <p>Nossa equipe chama você no WhatsApp em horário comercial. Se preferir adiantar, fale agora:</p>
-    <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar agora no WhatsApp</a>
+    <h2 class="display">Pedido enviado</h2>
+    <p>Obrigado. Vamos responder pelo WhatsApp em horário comercial.</p>
+    <a class="btn" data-direto href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Abrir o WhatsApp</a>
   </div>
 </dialog>
-<script src="assets/site.js?v=5" defer></script>
+<script src="assets/site.js?v=6" defer></script>
 <script src="assets/lead.js?v=5" defer></script>
 <!--/rodape-->
 </body>
